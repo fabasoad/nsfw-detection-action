@@ -29,7 +29,6 @@ runs:
   using: composite
   steps:
     - name: Validate inputs
-      if: env.SCAN_SCA_EXIT_CODE == '0'
       id: validate-inputs
       env:
         INPUT_PROVIDER: "${{ inputs.provider }}"
