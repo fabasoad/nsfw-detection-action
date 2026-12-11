@@ -19,6 +19,7 @@ by chosen provider.
   * [Contents](#contents)
   * [Providers](#providers)
     * [API4AI](#api4ai)
+    * [Clarifai](#clarifai)
     * [Cloudmersive](#cloudmersive)
     * [DeepAI](#deepai)
     * [Imagga](#imagga)
@@ -40,6 +41,13 @@ by chosen provider.
 Identifier is `api4ai`. Sign up to [API4AI](https://api4.ai/) official
 website, subscribe to the NSFW Image Recognition API and copy your API key
 from the dashboard.
+
+### Clarifai
+
+Identifier is `clarifai`. Sign up to [Clarifai](https://www.clarifai.com/)
+official website. Then create a Personal Access Token in your account
+security settings and copy it. The value of the `nsfw` concept of Clarifai's
+public NSFW model is used as the NSFW detection score.
 
 ### Cloudmersive
 
