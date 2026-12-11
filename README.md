@@ -22,6 +22,7 @@ by chosen provider.
     * [Clarifai](#clarifai)
     * [Cloudmersive](#cloudmersive)
     * [DeepAI](#deepai)
+    * [Hive](#hive)
     * [Imagga](#imagga)
     * [OpenAI](#openai)
     * [PicPurify](#picpurify)
@@ -61,6 +62,15 @@ Identifier is `deepai`. Sign up to [DeepAI](https://deepai.org/) official
 website. Then go to [API Keys](https://deepai.org/dashboard) page, create a
 new one and copy it. Note that the NSFW detector endpoint requires a DeepAI
 Pro subscription, there is no free tier for it.
+
+### Hive
+
+Identifier is `hive`. Sign up to [Hive](https://thehive.ai/) official
+website and copy the API key of your Visual Moderation project. Note that
+Hive Visual Moderation requires an annual contract for production use, the
+self-serve V3 playground key is limited to developer testing. The maximum of
+the `general_nsfw` and `general_suggestive` class scores is used as the NSFW
+detection score.
 
 ### Imagga
 
