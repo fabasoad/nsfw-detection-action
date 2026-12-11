@@ -21,6 +21,7 @@ by chosen provider.
     * [API4AI](#api4ai)
     * [Cloudmersive](#cloudmersive)
     * [DeepAI](#deepai)
+    * [Imagga](#imagga)
     * [OpenAI](#openai)
     * [PicPurify](#picpurify)
     * [SightEngine](#sightengine)
@@ -52,6 +53,16 @@ Identifier is `deepai`. Sign up to [DeepAI](https://deepai.org/) official
 website. Then go to [API Keys](https://deepai.org/dashboard) page, create a
 new one and copy it. Note that the NSFW detector endpoint requires a DeepAI
 Pro subscription, there is no free tier for it.
+
+### Imagga
+
+Identifier is `imagga`. Sign up to [Imagga](https://imagga.com/) official
+website. Then go to the dashboard and copy your API key and API secret. This
+provider requires to provide 2 API identifiers, so please put them into
+`api-key` parameter separated by comma. For example, `api-key` should be
+_123456,abcdef_ if your API key is _123456_ and your API secret is _abcdef_.
+The maximum of the `explicit` and `suggestive` category confidences of the
+Adult Content Detection categorizer is used as the NSFW detection score.
 
 ### OpenAI
 
