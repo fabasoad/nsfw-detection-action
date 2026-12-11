@@ -19,6 +19,7 @@ by chosen provider.
   * [Contents](#contents)
   * [Providers](#providers)
     * [Cloudmersive](#cloudmersive)
+    * [Hive](#hive)
     * [OpenAI](#openai)
     * [PicPurify](#picpurify)
     * [SightEngine](#sightengine)
@@ -37,6 +38,15 @@ by chosen provider.
 Identifier is `cloudmersive`. Sign up to [Cloudmersive](https://cloudmersive.com/)
 official website. Then go to [API Keys](https://account.cloudmersive.com/keys)
 page, create a new one and copy it.
+
+### Hive
+
+Identifier is `hive`. Sign up to [Hive](https://thehive.ai/) official
+website and copy the API key of your Visual Moderation project. Note that
+Hive Visual Moderation requires an annual contract for production use, the
+self-serve V3 playground key is limited to developer testing. The maximum of
+the `general_nsfw` and `general_suggestive` class scores is used as the NSFW
+detection score.
 
 ### OpenAI
 
