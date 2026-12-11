@@ -19,6 +19,7 @@ by chosen provider.
   * [Contents](#contents)
   * [Providers](#providers)
     * [Cloudmersive](#cloudmersive)
+    * [Imagga](#imagga)
     * [OpenAI](#openai)
     * [PicPurify](#picpurify)
     * [SightEngine](#sightengine)
@@ -37,6 +38,16 @@ by chosen provider.
 Identifier is `cloudmersive`. Sign up to [Cloudmersive](https://cloudmersive.com/)
 official website. Then go to [API Keys](https://account.cloudmersive.com/keys)
 page, create a new one and copy it.
+
+### Imagga
+
+Identifier is `imagga`. Sign up to [Imagga](https://imagga.com/) official
+website. Then go to the dashboard and copy your API key and API secret. This
+provider requires to provide 2 API identifiers, so please put them into
+`api-key` parameter separated by comma. For example, `api-key` should be
+_123456,abcdef_ if your API key is _123456_ and your API secret is _abcdef_.
+The maximum of the `explicit` and `suggestive` category confidences of the
+Adult Content Detection categorizer is used as the NSFW detection score.
 
 ### OpenAI
 
