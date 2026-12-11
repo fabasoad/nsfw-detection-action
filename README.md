@@ -18,6 +18,7 @@ by chosen provider.
 * [NSFW detection action](#nsfw-detection-action)
   * [Contents](#contents)
   * [Providers](#providers)
+    * [Clarifai](#clarifai)
     * [Cloudmersive](#cloudmersive)
     * [OpenAI](#openai)
     * [PicPurify](#picpurify)
@@ -31,6 +32,13 @@ by chosen provider.
 <!-- prettier-ignore-end -->
 
 ## Providers
+
+### Clarifai
+
+Identifier is `clarifai`. Sign up to [Clarifai](https://www.clarifai.com/)
+official website. Then create a Personal Access Token in your account
+security settings and copy it. The value of the `nsfw` concept of Clarifai's
+public NSFW model is used as the NSFW detection score.
 
 ### Cloudmersive
 
