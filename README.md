@@ -19,6 +19,7 @@ by chosen provider.
   * [Contents](#contents)
   * [Providers](#providers)
     * [Cloudmersive](#cloudmersive)
+    * [DeepAI](#deepai)
     * [OpenAI](#openai)
     * [PicPurify](#picpurify)
     * [SightEngine](#sightengine)
@@ -37,6 +38,13 @@ by chosen provider.
 Identifier is `cloudmersive`. Sign up to [Cloudmersive](https://cloudmersive.com/)
 official website. Then go to [API Keys](https://account.cloudmersive.com/keys)
 page, create a new one and copy it.
+
+### DeepAI
+
+Identifier is `deepai`. Sign up to [DeepAI](https://deepai.org/) official
+website. Then go to [API Keys](https://deepai.org/dashboard) page, create a
+new one and copy it. Note that the NSFW detector endpoint requires a DeepAI
+Pro subscription, there is no free tier for it.
 
 ### OpenAI
 
