@@ -18,7 +18,9 @@ by chosen provider.
 * [NSFW detection action](#nsfw-detection-action)
   * [Contents](#contents)
   * [Providers](#providers)
+    * [API4AI](#api4ai)
     * [Cloudmersive](#cloudmersive)
+    * [DeepAI](#deepai)
     * [Imagga](#imagga)
     * [OpenAI](#openai)
     * [PicPurify](#picpurify)
@@ -33,11 +35,24 @@ by chosen provider.
 
 ## Providers
 
+### API4AI
+
+Identifier is `api4ai`. Sign up to [API4AI](https://api4.ai/) official
+website, subscribe to the NSFW Image Recognition API and copy your API key
+from the dashboard.
+
 ### Cloudmersive
 
 Identifier is `cloudmersive`. Sign up to [Cloudmersive](https://cloudmersive.com/)
 official website. Then go to [API Keys](https://account.cloudmersive.com/keys)
 page, create a new one and copy it.
+
+### DeepAI
+
+Identifier is `deepai`. Sign up to [DeepAI](https://deepai.org/) official
+website. Then go to [API Keys](https://deepai.org/dashboard) page, create a
+new one and copy it. Note that the NSFW detector endpoint requires a DeepAI
+Pro subscription, there is no free tier for it.
 
 ### Imagga
 
