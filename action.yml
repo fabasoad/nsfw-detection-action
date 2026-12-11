@@ -18,7 +18,10 @@ inputs:
       to this parameter.
     required: true
   extensions:
-    description: Comma-separated list of file extensions for NSFW detection.
+    description: |
+      Comma-separated list of file extensions for NSFW detection.
+      Note that OpenAI provider supports only jpeg, jpg, png, gif
+      and webp extensions.
     required: false
     default: jpeg,jpg,png,gif,webp,tiff,bmp
   types:

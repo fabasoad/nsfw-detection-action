@@ -64,6 +64,22 @@ requires to provide 2 API identifiers, so please put them into `api-key` paramet
 separated by comma. For example, `api-key` should be _123456,abcdef_ if your
 `api_user` is _123456_ and `api_secret` is _abcdef_.
 
+### Supported extensions
+
+<!-- prettier-ignore-start -->
+| Provider     | Supported extensions        |
+|--------------|-----------------------------|
+| Cloudmersive | jpeg, jpg, png, gif, webp, tiff, bmp |
+| OpenAI       | jpeg, jpg, png, gif, webp   |
+| PicPurify    | jpeg, jpg, png, gif, webp, tiff, bmp |
+| SightEngine  | jpeg, jpg, png, gif, webp, tiff, bmp |
+<!-- prettier-ignore-end -->
+
+If an unsupported extension is requested for the chosen provider, the action
+prints a warning and files with that extension are not classified. If none of
+the requested extensions is supported by the provider, the action fails
+during input validation.
+
 ## Supported OS
 
 <!-- prettier-ignore-start -->
