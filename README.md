@@ -18,6 +18,7 @@ by chosen provider.
 * [NSFW detection action](#nsfw-detection-action)
   * [Contents](#contents)
   * [Providers](#providers)
+    * [API4AI](#api4ai)
     * [Cloudmersive](#cloudmersive)
     * [DeepAI](#deepai)
     * [OpenAI](#openai)
@@ -32,6 +33,12 @@ by chosen provider.
 <!-- prettier-ignore-end -->
 
 ## Providers
+
+### API4AI
+
+Identifier is `api4ai`. Sign up to [API4AI](https://api4.ai/) official
+website, subscribe to the NSFW Image Recognition API and copy your API key
+from the dashboard.
 
 ### Cloudmersive
 
