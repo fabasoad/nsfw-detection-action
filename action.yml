@@ -20,8 +20,9 @@ inputs:
   extensions:
     description: |
       Comma-separated list of file extensions for NSFW detection.
-      Note that OpenAI provider supports only jpeg, jpg, png, gif
-      and webp extensions.
+      Note that some providers support only a subset of them:
+      API4AI supports jpeg, jpg and png; Hive, Imagga and OpenAI
+      support jpeg, jpg, png, gif and webp.
     required: false
     default: jpeg,jpg,png,gif,webp,tiff,bmp
   types:

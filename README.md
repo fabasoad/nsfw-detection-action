@@ -113,7 +113,12 @@ separated by comma. For example, `api-key` should be _123456,abcdef_ if your
 <!-- prettier-ignore-start -->
 | Provider     | Supported extensions        |
 |--------------|-----------------------------|
+| API4AI       | jpeg, jpg, png              |
+| Clarifai     | jpeg, jpg, png, gif, webp, tiff, bmp |
 | Cloudmersive | jpeg, jpg, png, gif, webp, tiff, bmp |
+| DeepAI       | jpeg, jpg, png, gif, webp, tiff, bmp |
+| Hive         | jpeg, jpg, png, gif, webp   |
+| Imagga       | jpeg, jpg, png, gif, webp   |
 | OpenAI       | jpeg, jpg, png, gif, webp   |
 | PicPurify    | jpeg, jpg, png, gif, webp, tiff, bmp |
 | SightEngine  | jpeg, jpg, png, gif, webp, tiff, bmp |
