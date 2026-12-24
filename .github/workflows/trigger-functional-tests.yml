@@ -50,7 +50,7 @@ jobs:
         id: app-token
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
-          client-id: "${{ secrets.GH_APP_CONTENTS_CRUD_CLIENT_ID }}"
+          client-id: "${{ vars.GH_APP_CONTENTS_CRUD_CLIENT_ID }}"
           private-key: "${{ secrets.GH_APP_CONTENTS_CRUD_PRIVATE_KEY }}"
 
       - name: Checkout ${{ github.repository }}
